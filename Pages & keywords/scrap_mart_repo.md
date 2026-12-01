@@ -1,4 +1,4 @@
-# Project Repository: Scrap Mart
+﻿# Project Repository: Scrap Mart
 
 This document serves as the master data source for the **Scrap Mart** project. It contains all approved target pages, keywords, campaign target pages, Google My Business (GMB) link, business directory listings, and social/profile links required for the off-page SEO and content creation workflow.
 
@@ -62,7 +62,35 @@ This document serves as the master data source for the **Scrap Mart** project. I
 
 ## 3. Off-Page Campaign Target Pages
 
-### 3.1 October 2026 Campaign Targets
+### 3.1 November 2026 Campaign Targets
+
+#### Web 2.0 Target Pages (4 Sets)
+1. **Set 1:**
+   - Primary: `https://www.scrapmart.co.nz/auckland/scrap-prices` (Keywords: `Scrap Metal Prices Auckland`)
+   - Secondary: `https://www.scrapmart.co.nz/services/scrap-metal-buyers/christchurch` (Keywords: `Scrap Metal Buyers Christchurch`, `Sell Scrap Metal Christchurch`)
+2. **Set 2:**
+   - Primary: `https://www.scrapmart.co.nz/christchurch/scrap-prices` (Keywords: `Scrap Metal Prices Christchurch`)
+   - Secondary: `https://www.scrapmart.co.nz/services/scrap-metal-collection/auckland` (Keywords: `Scrap Metal Collection Auckland`, `Scrap Metal Pick-up Auckland`)
+3. **Set 3:**
+   - Primary: `https://www.scrapmart.co.nz/services/scrap-metal-collection/christchurch` (Keywords: `Scrap Metal Collection Christchurch`, `Scrap Metal Pick-up Christchurch`)
+   - Secondary: `https://www.scrapmart.co.nz/customers/tradie-scrap` (Keywords: `tradie scrap metal`, `tradie scrap metal auckland`)
+4. **Set 4:**
+   - Primary: `https://www.scrapmart.co.nz/what-we-buy/pvc-copper` (Keywords: `scrap pvc copper auckland`, `scrap pvc copper christchurch`)
+   - Secondary: `https://www.scrapmart.co.nz/what-we-buy/aluminium` (Keywords: `scrap aluminium auckland`, `scrap aluminium christchurch`)
+
+#### Guest Post Target Pages (4 Articles)
+1. `https://www.scrapmart.co.nz/auckland/scrap-prices` + Homepage (`https://www.scrapmart.co.nz`)
+2. `https://www.scrapmart.co.nz/christchurch/scrap-prices` + Homepage (`https://www.scrapmart.co.nz`)
+3. `https://www.scrapmart.co.nz/services/scrap-metal-collection/christchurch` + Homepage (`https://www.scrapmart.co.nz`)
+4. `https://www.scrapmart.co.nz/what-we-buy/pvc-copper` + Homepage (`https://www.scrapmart.co.nz`)
+
+#### Article Target Pages (4 Articles)
+1. `https://www.scrapmart.co.nz/services/scrap-metal-buyers/christchurch` + Homepage (`https://www.scrapmart.co.nz`)
+2. `https://www.scrapmart.co.nz/services/scrap-metal-collection/auckland` + Homepage (`https://www.scrapmart.co.nz`)
+3. `https://www.scrapmart.co.nz/customers/tradie-scrap` + Homepage (`https://www.scrapmart.co.nz`)
+4. `https://www.scrapmart.co.nz/what-we-buy/aluminium` + Homepage (`https://www.scrapmart.co.nz`)
+
+### 3.2 October 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (4 Sets)
 1. **Set 1:**
