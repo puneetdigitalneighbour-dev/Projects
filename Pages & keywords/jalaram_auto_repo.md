@@ -1,4 +1,4 @@
-# Project Repository: Jalaram Auto
+﻿# Project Repository: Jalaram Auto
 
 This document serves as the master data source for the **Jalaram Auto** project. It contains all approved target pages, keywords, campaign target pages, Google My Business (GMB) link, business directory listings, and social/profile links required for the off-page SEO and content creation workflow.
 
@@ -41,27 +41,41 @@ This document serves as the master data source for the **Jalaram Auto** project.
 
 ## 3. Off-Page Campaign Target Pages
 
-### 3.1 Web 2.0 Target Pages
+### 3.1 November 2026 Campaign Targets
 
-#### 1st Web 2.0 Target Pages
-- `https://www.jalaramauto.co.nz/hybrid-repairs`
-- `https://www.jalaramauto.co.nz/hybrid-battery-repair`
+#### Web 2.0 Target Pages (2 Sets)
+1. **Set 1:**
+   - Primary: `https://www.jalaramauto.co.nz/wof` (Keywords: `wof west auckland`, `warrant of fitness west auckland`)
+   - Secondary: `https://www.jalaramauto.co.nz/tyre-puncture-repair` (Keywords: `tyre puncture repair west auckland`, `puncture repair west auckland`)
+2. **Set 2:**
+   - Primary: `https://www.jalaramauto.co.nz/car-tyres` (Keywords: `car tyres west auckland`)
+   - Secondary: `https://www.jalaramauto.co.nz/air-conditioning` (Keywords: `car air conditioning services west auckland`, `car air conditioning repair west auckland`)
 
-#### 2nd Web 2.0 Target Pages
-- `https://www.jalaramauto.co.nz/mechanical-repairs`
-- `https://www.jalaramauto.co.nz/brake-and-rotor-skimming`
+#### Guest Post Target Pages (4 Articles)
+1. Articles 1 & 2: `https://www.jalaramauto.co.nz/wof` (Keywords: `wof west auckland`, `warrant of fitness west auckland`) + Homepage (`https://www.jalaramauto.co.nz/`)
+2. Articles 3 & 4: `https://www.jalaramauto.co.nz/car-tyres` (Keywords: `car tyres west auckland`) + Homepage (`https://www.jalaramauto.co.nz/`)
 
----
+#### Article Target Pages (4 Articles)
+1. Articles 1 & 2: `https://www.jalaramauto.co.nz/tyre-puncture-repair` (Keywords: `tyre puncture repair west auckland`, `puncture repair west auckland`) + Homepage (`https://www.jalaramauto.co.nz/`)
+2. Articles 3 & 4: `https://www.jalaramauto.co.nz/air-conditioning` (Keywords: `car air conditioning services west auckland`, `car air conditioning repair west auckland`) + Homepage (`https://www.jalaramauto.co.nz/`)
 
-### 3.2 Guest Post Target Pages
-- `https://www.jalaramauto.co.nz/hybrid-repairs`
-- `https://www.jalaramauto.co.nz/mechanical-repairs`
+### 3.2 October 2026 Campaign Targets
 
----
+#### Web 2.0 Target Pages (2 Sets)
+1. **Set 1:**
+   - Primary: `https://www.jalaramauto.co.nz/hybrid-repairs` (Keywords: `hybrid car service west auckland`, `hybrid battery west auckland`)
+   - Secondary: `https://www.jalaramauto.co.nz/hybrid-battery-repair` (Keywords: `hybrid battery repair west auckland`, `hybrid battery replacement`)
+2. **Set 2:**
+   - Primary: `https://www.jalaramauto.co.nz/mechanical-repairs` (Keywords: `mechanical repairs west auckland`, `auto mechanical repairs west auckland`)
+   - Secondary: `https://www.jalaramauto.co.nz/brake-and-rotor-skimming` (Keywords: `brake repairs west auckland`, `brake rotors skimming`)
 
-### 3.3 Article Target Pages
-- `https://www.jalaramauto.co.nz/hybrid-battery-repair`
-- `https://www.jalaramauto.co.nz/brake-and-rotor-skimming`
+#### Guest Post Target Pages (4 Articles)
+1. Articles 1 & 2: `https://www.jalaramauto.co.nz/hybrid-repairs` + Homepage (`https://www.jalaramauto.co.nz/`)
+2. Articles 3 & 4: `https://www.jalaramauto.co.nz/mechanical-repairs` + Homepage (`https://www.jalaramauto.co.nz/`)
+
+#### Article Target Pages (4 Articles)
+1. Articles 1 & 2: `https://www.jalaramauto.co.nz/hybrid-battery-repair` + Homepage (`https://www.jalaramauto.co.nz/`)
+2. Articles 3 & 4: `https://www.jalaramauto.co.nz/brake-and-rotor-skimming` + Homepage (`https://www.jalaramauto.co.nz/`)
 
 ---
 
