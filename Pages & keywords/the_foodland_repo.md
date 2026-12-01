@@ -1,4 +1,4 @@
-﻿# Project Repository: The Foodland
+﻿﻿# Project Repository: The Foodland
 
 This document serves as the master data source for **The Foodland** project. It contains all approved target pages, keywords, campaign target pages, Google My Business (GMB) link, business directory listings, and social/profile links required for the off-page SEO and content creation workflow.
 
@@ -103,7 +103,35 @@ This document serves as the master data source for **The Foodland** project. It 
 
 ## 3. Off-Page Campaign Target Pages
 
-### 3.1 October 2026 Campaign Targets
+### 3.1 November 2026 Campaign Targets
+
+#### Web 2.0 Target Pages (4 Sets)
+1. **Set 1:**
+   - Primary: `https://thefoodland.nz/grocery/curry-paste/` (Keywords: `Curry Paste Nz`, `Curry Paste`)
+   - Secondary: `https://thefoodland.nz/grocery/jaggery/` (Keywords: `Jaggery Powder`, `Shop Jaggery Online`)
+2. **Set 2:**
+   - Primary: `https://thefoodland.nz/grocery/drink/` (Keywords: `Milk Drinks`, `Milk Beverages`)
+   - Secondary: `https://thefoodland.nz/grocery/ghee/` (Keywords: `Desi Ghee Nz`)
+3. **Set 3:**
+   - Primary: `https://thefoodland.nz/dals-flours-dals-flours/flours-dals-flours-dals-flours/` (Keywords: `Flours Nz`, `Flours`)
+   - Secondary: `https://thefoodland.nz/dals-flours/dals-dals-flours/` (Keywords: `Indian Lentils`, `Lentils Nz`)
+4. **Set 4:**
+   - Primary: `https://thefoodland.nz/cosmetics/ponds-cold-cream-55ml/` (Keywords: `Ponds Cold Cream Nz`, `Cold Cream Nz`)
+   - Secondary: `https://thefoodland.nz/dry-fruits-and-nuts/white-poppy-seeds-500gm/` (Keywords: `White Poppy Seeds Nz`)
+
+#### Guest Post Target Pages (4 Articles)
+1. `https://thefoodland.nz/grocery/curry-paste/` + Homepage (`https://thefoodland.nz/`)
+2. `https://thefoodland.nz/grocery/drink/` + Homepage (`https://thefoodland.nz/`)
+3. `https://thefoodland.nz/dals-flours-dals-flours/flours-dals-flours-dals-flours/` + Homepage (`https://thefoodland.nz/`)
+4. `https://thefoodland.nz/cosmetics/ponds-cold-cream-55ml/` + Homepage (`https://thefoodland.nz/`)
+
+#### Article Target Pages (4 Articles)
+1. `https://thefoodland.nz/grocery/jaggery/` + Homepage (`https://thefoodland.nz/`)
+2. `https://thefoodland.nz/grocery/ghee/` + Homepage (`https://thefoodland.nz/`)
+3. `https://thefoodland.nz/dals-flours/dals-dals-flours/` + Homepage (`https://thefoodland.nz/`)
+4. `https://thefoodland.nz/dry-fruits-and-nuts/white-poppy-seeds-500gm/` + Homepage (`https://thefoodland.nz/`)
+
+### 3.2 October 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (4 Sets)
 1. **Set 1:**
@@ -131,9 +159,7 @@ This document serves as the master data source for **The Foodland** project. It 
 3. `https://thefoodland.nz/grocery/rice/`
 4. `https://thefoodland.nz/grocery/coffee/`
 
----
-
-### 3.2 September 2026 Campaign Targets
+### 3.3 September 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (September)
 
