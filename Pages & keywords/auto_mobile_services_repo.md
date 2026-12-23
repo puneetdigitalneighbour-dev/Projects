@@ -1,4 +1,4 @@
-﻿# Project Repository: Auto Mobile Services
+﻿﻿# Project Repository: Auto Mobile Services
 
 This document serves as the master data source for the **Auto Mobile Services** project. It contains all approved target pages, keywords, campaign target pages, Google My Business (GMB) link, business directory listings, and social/profile links required for the off-page SEO and content creation workflow.
 
@@ -33,7 +33,27 @@ This document serves as the master data source for the **Auto Mobile Services** 
 
 ## 3. Off-Page Campaign Target Pages
 
-### 3.1 November 2026 Campaign Targets
+### 3.1 December 2026 Campaign Targets
+
+#### Web 2.0 Target Pages (2 Sets)
+1. **Set 1:**
+   - Primary: `https://automobileservices.nz/services/warrant-of-fitness-in-south-auckland/` (Keywords: `Wof South Auckland`, `warrant of fitness in papatoetoe`)
+   - Secondary: `https://automobileservices.nz/services/car-servicing-in-south-auckland/` (Keywords: `Car Service South Auckland`, `Best Car Service Papatoetoe`)
+2. **Set 2:**
+   - Primary: `https://automobileservices.nz/services/auto-electrical-in-south-auckland/` (Keywords: `Auto Electrical South Auckland`, `Auto Electrician Papatoetoe`)
+   - Secondary: `https://automobileservices.nz/services/` (Keywords: `Auto Mobile Services In South Auckland`)
+
+#### Guest Post Target Pages (2 Target URLs - 4 Articles)
+1. Articles 1 & 2: `https://automobileservices.nz/services/warrant-of-fitness-in-south-auckland/` (Keywords: `Wof South Auckland`, `warrant of fitness in papatoetoe`) + Homepage (`https://automobileservices.nz/`)
+2. Articles 3 & 4: `https://automobileservices.nz/services/auto-electrical-in-south-auckland/` (Keywords: `Auto Electrical South Auckland`, `Auto Electrical Papatoetoe`) + Homepage (`https://automobileservices.nz/`)
+
+#### Article Target Pages (2 Target URLs - 4 Articles)
+1. Articles 1 & 2: `https://automobileservices.nz/services/car-servicing-in-south-auckland/` (Keywords: `Car Service South Auckland`, `Best Car Service Papatoetoe`) + Homepage (`https://automobileservices.nz/`)
+2. Articles 3 & 4: `https://automobileservices.nz/services/` (Keywords: `Auto Mobile Services In South Auckland`) + Homepage (`https://automobileservices.nz/`)
+
+---
+
+### 3.2 November 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (2 Sets)
 1. **Set 1:**
@@ -53,7 +73,7 @@ This document serves as the master data source for the **Auto Mobile Services** 
 
 ---
 
-### 3.2 October 2026 Campaign Targets
+### 3.3 October 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (2 Sets)
 1. **Set 1:**
@@ -73,7 +93,7 @@ This document serves as the master data source for the **Auto Mobile Services** 
 
 ---
 
-### 3.3 September 2026 Campaign Targets
+### 3.4 September 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (September)
 
