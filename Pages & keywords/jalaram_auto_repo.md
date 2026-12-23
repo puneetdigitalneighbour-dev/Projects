@@ -1,4 +1,4 @@
-﻿# Project Repository: Jalaram Auto
+﻿﻿# Project Repository: Jalaram Auto
 
 This document serves as the master data source for the **Jalaram Auto** project. It contains all approved target pages, keywords, campaign target pages, Google My Business (GMB) link, business directory listings, and social/profile links required for the off-page SEO and content creation workflow.
 
@@ -41,7 +41,25 @@ This document serves as the master data source for the **Jalaram Auto** project.
 
 ## 3. Off-Page Campaign Target Pages
 
-### 3.1 November 2026 Campaign Targets
+### 3.1 December 2026 Campaign Targets
+
+#### Web 2.0 Target Pages (2 Sets)
+1. **Set 1:**
+   - Primary: `https://www.jalaramauto.co.nz/new-hybrid-batteries` (Keywords: `buy new hybrid battery Auckland`, `new hybrid battery West Auckland`)
+   - Secondary: `https://www.jalaramauto.co.nz/hybrid-repairs` (Keywords: `hybrid car service west auckland`, `hybrid battery west auckland`)
+2. **Set 2:**
+   - Primary: `https://www.jalaramauto.co.nz/car-service-packages` (Keywords: `Car service packages west auckland`)
+   - Secondary: `https://www.jalaramauto.co.nz/brake-and-rotor-skimming` (Keywords: `brake repairs west auckland`, `brake rotors skimming`)
+
+#### Guest Post Target Pages (4 Articles)
+1. Articles 1 & 2: `https://www.jalaramauto.co.nz/new-hybrid-batteries` (Keywords: `buy new hybrid battery Auckland`, `new hybrid battery West Auckland`) + Homepage (`https://www.jalaramauto.co.nz/`)
+2. Articles 3 & 4: `https://www.jalaramauto.co.nz/car-service-packages` (Keywords: `Car service packages west auckland`) + Homepage (`https://www.jalaramauto.co.nz/`)
+
+#### Article Target Pages (4 Articles)
+1. Articles 1 & 2: `https://www.jalaramauto.co.nz/hybrid-repairs` (Keywords: `hybrid car service west auckland`, `hybrid battery west auckland`) + Homepage (`https://www.jalaramauto.co.nz/`)
+2. Articles 3 & 4: `https://www.jalaramauto.co.nz/brake-and-rotor-skimming` (Keywords: `brake repairs west auckland`, `brake rotors skimming`) + Homepage (`https://www.jalaramauto.co.nz/`)
+
+### 3.2 November 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (2 Sets)
 1. **Set 1:**
@@ -59,7 +77,7 @@ This document serves as the master data source for the **Jalaram Auto** project.
 1. Articles 1 & 2: `https://www.jalaramauto.co.nz/tyre-puncture-repair` (Keywords: `tyre puncture repair west auckland`, `puncture repair west auckland`) + Homepage (`https://www.jalaramauto.co.nz/`)
 2. Articles 3 & 4: `https://www.jalaramauto.co.nz/air-conditioning` (Keywords: `car air conditioning services west auckland`, `car air conditioning repair west auckland`) + Homepage (`https://www.jalaramauto.co.nz/`)
 
-### 3.2 October 2026 Campaign Targets
+### 3.3 October 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (2 Sets)
 1. **Set 1:**
