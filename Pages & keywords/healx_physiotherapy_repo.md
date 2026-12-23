@@ -1,4 +1,4 @@
-﻿﻿# Project Repository: Healx Physiotherapy
+﻿﻿﻿# Project Repository: Healx Physiotherapy
 
 This document serves as the master data source for the **Healx Physiotherapy** project. It contains all approved target pages, keywords, campaign target pages, Google My Business (GMB) link, business directory listings, and social/profile links required for the off-page SEO and content creation workflow.
 
@@ -34,7 +34,25 @@ This document serves as the master data source for the **Healx Physiotherapy** p
 
 ## 3. Off-Page Campaign Target Pages
 
-### 3.1 November 2026 Campaign Targets
+### 3.1 December 2026 Campaign Targets
+
+#### Web 2.0 Target Pages (2 Sets)
+1. **Set 1:**
+   - Primary: `http://healxphysio.ca/services/cupping-therapy` (Keywords: `Cupping Therapy Treatment`, `Cupping Therapy Woodbridge`)
+   - Secondary: `http://healxphysio.ca/services/vestibular-rehabilitation` (Keywords: `Vestibular Rehabilitation Physiotherapy`, `Vestibular Rehabilitation Woodbridge`)
+2. **Set 2:**
+   - Primary: `http://healxphysio.ca/services/physiotherapy` (Keywords: `Physiotherapy In Woodbridge`, `Woodbridge Physiotherapy`)
+   - Secondary: `http://healxphysio.ca/services/massage-therapy` (Keywords: `Massage Therapy Woodbridge`, `Massage Therapist In Woodbridge`)
+
+#### Guest Post Target Pages (4 Articles)
+1. Articles 1 & 2: `http://healxphysio.ca/services/cupping-therapy` (Keywords: `Cupping Therapy Treatment`, `Cupping Therapy Woodbridge`) + Homepage (`http://healxphysio.ca`)
+2. Articles 3 & 4: `http://healxphysio.ca/services/physiotherapy` (Keywords: `Physiotherapy In Woodbridge`, `Woodbridge Physiotherapy`) + Homepage (`http://healxphysio.ca`)
+
+#### Article Target Pages (4 Articles)
+1. Articles 1 & 2: `http://healxphysio.ca/services/vestibular-rehabilitation` (Keywords: `Vestibular Rehabilitation Physiotherapy`, `Vestibular Rehabilitation Therapy`) + Homepage (`http://healxphysio.ca`)
+2. Articles 3 & 4: `http://healxphysio.ca/services/massage-therapy` (Keywords: `Massage Therapy Woodbridge`, `Massage Therapist In Woodbridge`) + Homepage (`http://healxphysio.ca`)
+
+### 3.2 November 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (2 Sets)
 1. **Set 1:**
@@ -52,7 +70,7 @@ This document serves as the master data source for the **Healx Physiotherapy** p
 1. Articles 1 & 2: `http://healxphysio.ca/services/telehealth-physiotherapy` (Keywords: `Telehealth Physiotherapy`, `Telehealth Physiotherapy Woodbridge`) + Homepage (`http://healxphysio.ca`)
 2. Articles 3 & 4: `http://healxphysio.ca/services/vestibular-rehabilitation` (Keywords: `Vestibular Rehabilitation Physiotherapy`, `Vestibular Rehabilitation Woodbridge`) + Homepage (`http://healxphysio.ca`)
 
-### 3.2 October 2026 Campaign Targets
+### 3.3 October 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (2 Sets)
 1. **Set 1:**
@@ -70,7 +88,7 @@ This document serves as the master data source for the **Healx Physiotherapy** p
 1. Articles 1 & 2: `http://healxphysio.ca/services/massage-therapy` (Keywords: `Massage Therapy Woodbridge`, `Massage Therapist In Woodbridge`) + Homepage (`http://healxphysio.ca`)
 2. Articles 3 & 4: `http://healxphysio.ca/services` (Keywords: `Physiotherapy Services Woodbridge`) + Homepage (`http://healxphysio.ca`)
 
-### 3.3 September 2026 Campaign Targets
+### 3.4 September 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (2 Sets)
 1. **Set 1:**
@@ -89,6 +107,7 @@ This document serves as the master data source for the **Healx Physiotherapy** p
 2. Articles 3 & 4: `http://healxphysio.ca/services/shockwave-therapy` (Keywords: `Shockwave Therapy Woodbridge`) + Homepage
 
 ---
+
 ## 4. Business Listings & Local Citations
 
 | # | Platform / Directory | Listing URL |
