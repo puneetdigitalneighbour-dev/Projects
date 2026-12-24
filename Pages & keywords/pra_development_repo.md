@@ -1,4 +1,4 @@
-﻿# Project Repository: PRA Development
+﻿﻿# Project Repository: PRA Development
 
 This document serves as the master data source for the **PRA Development** project. It contains all approved target pages, keywords, campaign target pages, Google My Business (GMB) link, business directory listings, and social/profile links required for the off-page SEO and content creation workflow.
 
@@ -73,7 +73,25 @@ This document serves as the master data source for the **PRA Development** proje
 
 ## 3. Off-Page Campaign Target Pages
 
-### 3.1 November 2026 Campaign Targets
+### 3.1 December 2026 Campaign Targets
+
+#### Web 2.0 Target Pages (2 Sets)
+1. **Set 1:**
+   - Primary: `https://pradevelopments.co.nz/properties/` (Keywords: `Christchurch Homes For Sale`, `Houses For Sale In Christchurch`)
+   - Secondary: `https://pradevelopments.co.nz/home-developments-in-christchurch/` (Keywords: `Home Developments In Christchurch`, `Christchurch Home Developments`)
+2. **Set 2:**
+   - Primary: `https://pradevelopments.co.nz/residential-property-developers-in-christchurch/` (Keywords: `Residential Property Developers In Christchurch`, `Christchurch Residential Property Developers`)
+   - Secondary: `https://pradevelopments.co.nz/home-developers-in-christchurch/` (Keywords: `Home Developers In Christchurch`, `Best Home Developers Christchurch`)
+
+#### Guest Post Target Pages (4 Articles)
+1. Articles 1 & 2: `https://pradevelopments.co.nz/properties/` (Keywords: `Christchurch Homes For Sale`, `Houses For Sale In Christchurch`) + Homepage (`https://pradevelopments.co.nz/`)
+2. Articles 3 & 4: `https://pradevelopments.co.nz/residential-property-developers-in-christchurch/` (Keywords: `Residential Property Developers In Christchurch`, `Best Residential Property Developers Christchurch`) + Homepage (`https://pradevelopments.co.nz/`)
+
+#### Article Target Pages (4 Articles)
+1. Articles 1 & 2: `https://pradevelopments.co.nz/home-developments-in-christchurch/` (Keywords: `Home Developments In Christchurch`, `New Home Developments`) + Homepage (`https://pradevelopments.co.nz/`)
+2. Articles 3 & 4: `https://pradevelopments.co.nz/home-developers-in-christchurch/` (Keywords: `Home Developers In Christchurch`, `Best Home Developers Christchurch`) + Homepage (`https://pradevelopments.co.nz/`)
+
+### 3.2 November 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (2 Sets)
 1. **Set 1:**
@@ -91,7 +109,7 @@ This document serves as the master data source for the **PRA Development** proje
 1. Articles 1 & 2: `https://pradevelopments.co.nz/properties-in-christchurch/` (Keywords: `Properties In Christchurch`, `Properties For Sale In Christchurch`) + Homepage (`https://pradevelopments.co.nz/`)
 2. Articles 3 & 4: `https://pradevelopments.co.nz/new-developments-in-christchurch/` (Keywords: `New Developments In Christchurch`, `Christchurch New Developments For Sale`) + Homepage (`https://pradevelopments.co.nz/`)
 
-### 3.2 October 2026 Campaign Targets
+### 3.3 October 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (4 Sets)
 1. **Set 1:**
