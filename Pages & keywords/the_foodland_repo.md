@@ -1,4 +1,4 @@
-﻿﻿# Project Repository: The Foodland
+﻿﻿﻿# Project Repository: The Foodland
 
 This document serves as the master data source for **The Foodland** project. It contains all approved target pages, keywords, campaign target pages, Google My Business (GMB) link, business directory listings, and social/profile links required for the off-page SEO and content creation workflow.
 
@@ -103,7 +103,35 @@ This document serves as the master data source for **The Foodland** project. It 
 
 ## 3. Off-Page Campaign Target Pages
 
-### 3.1 November 2026 Campaign Targets
+### 3.1 December 2026 Campaign Targets
+
+#### Web 2.0 Target Pages (4 Sets)
+1. **Set 1:**
+   - Primary: `https://thefoodland.nz/dry-fruits-and-nuts/fresh-dates-500gm/` (Keywords: `Fresh Dates`, `Fresh Dates Nz`, `Dates Nz`)
+   - Secondary: `https://thefoodland.nz/dals-flours-dals-flours/flours-dals-flours-dals-flours/` (Keywords: `Flours Nz`, `Flours`)
+2. **Set 2:**
+   - Primary: `https://thefoodland.nz/grocery/sweets/` (Keywords: `Indian Sweets`, `Sweet Shop`)
+   - Secondary: `https://thefoodland.nz/organic-foods/soy-milk-unswetened-organic-1kg/` (Keywords: `Soy Milk`, `Unsweetened Soy Milk`)
+3. **Set 3:**
+   - Primary: `https://thefoodland.nz/grocery/tamarind/` (Keywords: `Tamarind Paste`, `Tamarind Puree`)
+   - Secondary: `https://thefoodland.nz/himalaya-supplements/moringa-leaves-powder-70g/` (Keywords: `Moringa Powder Nz`, `Moringa Powder`)
+4. **Set 4:**
+   - Primary: `https://thefoodland.nz/himalaya-supplements/moringa-leaves-powder-70g/` (Keywords: `Moringa Powder`)
+   - Secondary: `https://thefoodland.nz/dals-flours-dals-flours/flours-dals-flours-dals-flours/glutinous-rice-flour-1kg/` (Keywords: `Glutinous Rice Flour Nz`, `Glutinous Rice Flour`)
+
+#### Guest Post Target Pages (4 Articles)
+1. `https://thefoodland.nz/dry-fruits-and-nuts/fresh-dates-500gm/` + Homepage (`https://thefoodland.nz/`)
+2. `https://thefoodland.nz/grocery/sweets/` + Homepage (`https://thefoodland.nz/`)
+3. `https://thefoodland.nz/grocery/tamarind/` + Homepage (`https://thefoodland.nz/`)
+4. `https://thefoodland.nz/himalaya-supplements/moringa-leaves-powder-70g/` + Homepage (`https://thefoodland.nz/`)
+
+#### Article Target Pages (4 Articles)
+1. `https://thefoodland.nz/dals-flours-dals-flours/flours-dals-flours-dals-flours/` + Homepage (`https://thefoodland.nz/`)
+2. `https://thefoodland.nz/organic-foods/soy-milk-unswetened-organic-1kg/` + Homepage (`https://thefoodland.nz/`)
+3. `https://thefoodland.nz/himalaya-supplements/moringa-leaves-powder-70g/` + Homepage (`https://thefoodland.nz/`)
+4. `https://thefoodland.nz/dals-flours-dals-flours/flours-dals-flours-dals-flours/glutinous-rice-flour-1kg/` + Homepage (`https://thefoodland.nz/`)
+
+### 3.2 November 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (4 Sets)
 1. **Set 1:**
@@ -131,7 +159,7 @@ This document serves as the master data source for **The Foodland** project. It 
 3. `https://thefoodland.nz/dals-flours/dals-dals-flours/` + Homepage (`https://thefoodland.nz/`)
 4. `https://thefoodland.nz/dry-fruits-and-nuts/white-poppy-seeds-500gm/` + Homepage (`https://thefoodland.nz/`)
 
-### 3.2 October 2026 Campaign Targets
+### 3.3 October 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (4 Sets)
 1. **Set 1:**
@@ -159,7 +187,7 @@ This document serves as the master data source for **The Foodland** project. It 
 3. `https://thefoodland.nz/grocery/rice/`
 4. `https://thefoodland.nz/grocery/coffee/`
 
-### 3.3 September 2026 Campaign Targets
+### 3.4 September 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (September)
 
