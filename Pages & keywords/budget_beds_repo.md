@@ -1,4 +1,4 @@
-﻿# Project Repository: Budget Beds
+# Project Repository: Budget Beds
 
 This document serves as the master data source for the **Budget Beds** project. It contains all approved target pages, keywords, campaign target pages, Google My Business (GMB) link, business directory listings, and social/profile links required for the off-page SEO and content creation workflow.
 
@@ -45,7 +45,36 @@ This document serves as the master data source for the **Budget Beds** project. 
 
 ## 3. Off-Page Campaign Target Pages
 
-### 3.1 November 2026 Campaign Targets
+### 3.1 December 2026 Campaign Targets
+
+#### Web 2.0 Target Pages (4 Sets)
+1. **Set 1:**
+   - Primary: https://www.budgetbeds.co.nz/collections/single-bed (Keywords: Single Bed Nz, Single Bed Auckland)
+   - Secondary: https://www.budgetbeds.co.nz/collections/queen-size-headboards (Keywords: Queen Headboard Nz, Queen Headboard Auckland)
+2. **Set 2:**
+   - Primary: https://www.budgetbeds.co.nz/collections/king-single-bed (Keywords: King Single Bed Nz, King Single Bed Auckland)
+   - Secondary: https://www.budgetbeds.co.nz/collections/mattress-king (Keywords: King Mattress Nz, King Mattress Auckland)
+3. **Set 3:**
+   - Primary: https://www.budgetbeds.co.nz/collections/mattress-king-single (Keywords: King Single Mattress Nz, King Single Mattress Auckland)
+   - Secondary: https://www.budgetbeds.co.nz/collections/king-headboards (Keywords: King Headboard Nz, King Headboard Auckland)
+4. **Set 4:**
+   - Primary: https://www.budgetbeds.co.nz/collections/double-size-headboards (Keywords: Double Headboard Nz, Double Headboard Auckland)
+   - Secondary: https://www.budgetbeds.co.nz/collections/california-king-bed (Keywords: California King Bed Nz, California King Bed Auckland)
+
+#### Guest Post Target Pages (4 Articles)
+1. https://www.budgetbeds.co.nz/collections/single-bed (Keywords: Single Bed Nz, Single Bed Auckland) + Homepage (https://www.budgetbeds.co.nz/)
+2. https://www.budgetbeds.co.nz/collections/king-single-bed (Keywords: King Single Bed Nz, King Single Bed Auckland) + Homepage (https://www.budgetbeds.co.nz/)
+3. https://www.budgetbeds.co.nz/collections/mattress-king-single (Keywords: King Single Mattress Nz, King Single Mattress Auckland) + Homepage (https://www.budgetbeds.co.nz/)
+4. https://www.budgetbeds.co.nz/collections/double-size-headboards (Keywords: Double Headboard Nz, Double Headboard Auckland) + Homepage (https://www.budgetbeds.co.nz/)
+
+#### Article Target Pages (4 Articles)
+1. https://www.budgetbeds.co.nz/collections/queen-size-headboards (Keywords: Queen Headboard Nz, Queen Headboard Auckland) + Homepage (https://www.budgetbeds.co.nz/)
+2. https://www.budgetbeds.co.nz/collections/mattress-king (Keywords: King Mattress Nz, King Mattress Auckland) + Homepage (https://www.budgetbeds.co.nz/)
+3. https://www.budgetbeds.co.nz/collections/king-headboards (Keywords: King Headboard Nz, King Headboard Auckland) + Homepage (https://www.budgetbeds.co.nz/)
+4. https://www.budgetbeds.co.nz/collections/california-king-bed (Keywords: California King Bed Nz, California King Bed Auckland) + Homepage (https://www.budgetbeds.co.nz/)
+
+---
+### 3.2 November 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (4 Sets)
 1. **Set 1:**
@@ -75,7 +104,7 @@ This document serves as the master data source for the **Budget Beds** project. 
 
 ---
 
-### 3.2 October 2026 Campaign Targets
+### 3.3 October 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (4 Sets)
 1. **Set 1:**
@@ -105,7 +134,7 @@ This document serves as the master data source for the **Budget Beds** project. 
 
 ---
 
-### 3.3 September 2026 Campaign Targets
+### 3.4 September 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (September)
 
