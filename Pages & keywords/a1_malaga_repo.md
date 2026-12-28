@@ -1,4 +1,4 @@
-﻿﻿# Project Repository: A1 Malaga Auto Dismantlers
+﻿﻿﻿# Project Repository: A1 Malaga Auto Dismantlers
 
 This document serves as the master data source for the **A1 Malaga Auto Dismantlers** project. It contains all approved target pages, keywords, campaign target pages, Google My Business (GMB) link, business directory listings, and social/profile links required for the off-page SEO and content creation workflow.
 
@@ -132,7 +132,35 @@ This document serves as the master data source for the **A1 Malaga Auto Dismantl
 
 ## 3. Off-Page Campaign Target Pages
 
-### 3.1 November 2026 Campaign Targets
+### 3.1 December 2026 Campaign Targets
+
+#### Web 2.0 Target Pages (4 Sets)
+1. **Set 1:**
+   - Primary: `https://a1malagaautodismantlers.com.au/car-wreckers-in-perth/` (Keywords: `Cash For Car Wrecks Perth`, `Wreckers In Perth`, `Car Dismantlers Perth`)
+   - Secondary: `https://a1malagaautodismantlers.com.au/auto-wreckers-in-perth/` (Keywords: `Auto Wreckers Perth`, `Motor Wreckers Perth`, `Auto Wreckers Perth WA`)
+2. **Set 2:**
+   - Primary: `https://a1malagaautodismantlers.com.au/car-wreckers-in-western-australia/` (Keywords: `Car Wreckers Western Australia`)
+   - Secondary: `https://a1malagaautodismantlers.com.au/auto-wreckers-in-western-australia/` (Keywords: `Auto Wreckers Western Australia`)
+3. **Set 3:**
+   - Primary: `https://a1malagaautodismantlers.com.au/truck-wreckers-in-perth/` (Keywords: `Truck Wreckers Perth`, `Truck Wreckers Perth Wa`)
+   - Secondary: `https://a1malagaautodismantlers.com.au/auto-wreckers-in-malaga/` (Keywords: `Wrecker Malaga`, `Best Malaga Auto Wreckers`)
+4. **Set 4:**
+   - Primary: `https://a1malagaautodismantlers.com.au/superfast-car-removals-in-perth/` (Keywords: `Superfast Car Removal Perth`, `Perth Fast Car Removal`)
+   - Secondary: `https://a1malagaautodismantlers.com.au/car-wreckers-in-bayswater/` (Keywords: `Bayswater Wreckers Vic`)
+
+#### Guest Post Target Pages (4 Articles)
+1. `https://a1malagaautodismantlers.com.au/car-wreckers-in-perth/` + Homepage (`https://a1malagaautodismantlers.com.au/`)
+2. `https://a1malagaautodismantlers.com.au/car-wreckers-in-western-australia/` + Homepage (`https://a1malagaautodismantlers.com.au/`)
+3. `https://a1malagaautodismantlers.com.au/truck-wreckers-in-perth/` + Homepage (`https://a1malagaautodismantlers.com.au/`)
+4. `https://a1malagaautodismantlers.com.au/superfast-car-removals-in-perth/` + Homepage (`https://a1malagaautodismantlers.com.au/`)
+
+#### Article Target Pages (4 Articles)
+1. `https://a1malagaautodismantlers.com.au/auto-wreckers-in-perth/` + Homepage (`https://a1malagaautodismantlers.com.au/`)
+2. `https://a1malagaautodismantlers.com.au/auto-wreckers-in-western-australia/` + Homepage (`https://a1malagaautodismantlers.com.au/`)
+3. `https://a1malagaautodismantlers.com.au/auto-wreckers-in-malaga/` + Homepage (`https://a1malagaautodismantlers.com.au/`)
+4. `https://a1malagaautodismantlers.com.au/car-wreckers-in-bayswater/` + Homepage (`https://a1malagaautodismantlers.com.au/`)
+
+### 3.2 November 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (4 Sets)
 1. **Set 1:**
@@ -160,7 +188,7 @@ This document serves as the master data source for the **A1 Malaga Auto Dismantl
 3. `https://a1malagaautodismantlers.com.au/accident-car-removals-in-western-australia/` + Homepage (`https://a1malagaautodismantlers.com.au/`)
 4. `https://a1malagaautodismantlers.com.au/scrap-car-removals-in-western-australia/` + Homepage (`https://a1malagaautodismantlers.com.au/`)
 
-### 3.2 October 2026 Campaign Targets
+### 3.3 October 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (4 Sets)
 1. **Set 1:**
@@ -188,7 +216,7 @@ This document serves as the master data source for the **A1 Malaga Auto Dismantl
 3. https://a1malagaautodismantlers.com.au/4wd-wreckers-in-perth/
 4. https://a1malagaautodismantlers.com.au/cash-for-junk-cars-in-perth/
 
-### 3.3 September 2026 Campaign Targets
+### 3.4 September 2026 Campaign Targets
 
 #### Web 2.0 Target Pages (September)
 
